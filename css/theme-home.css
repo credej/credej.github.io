@@ -151,7 +151,6 @@ body .category-sub-excerpt p {
   padding: 4px 0;
 }
 body .category-sub-title h2 {
-  color: white;
   font-size: var(--font-xxxl);
   padding: 8px 0;
   text-shadow: var(--text-shadow-2);
@@ -419,7 +418,7 @@ body.dark-mode .intro-text {
   color: var(--color-grey-2);
 }
 body.dark-mode .navbar-menu i:hover {
-  color: var(--color-blue-light);
+  color: var(--color-white);
 }
 body.dark-mode .neon-blue {
   animation: pulsate-blue 0.11s ease-in-out infinite alternate;
@@ -567,10 +566,14 @@ body.dark-mode .stats {
   body .intro-icons i {
     font-size: var(--font-xxxl);
   }
+  body .intro-text {
+    padding: 0 0 60px;
+  }
   body .intro-text p {
     font-size: var(--font-l);
     line-height: 1.8rem;
     text-align: center;
+    padding: 0 24px;
   }
   body .intro-text a {
     font-size: var(--font-xl);
@@ -583,13 +586,6 @@ body.dark-mode .stats {
   }
   body .intro-icons i {
     font-size: var(--font-xxxl) !important;
-  }
-  body .intro-text {
-    padding: 0 0 60px;
-  }
-  body .intro-text p {
-    padding: 24px 36px;
-    padding: 0 8.5vw;
   }
   body .project-tags,
   body .stats h1,
@@ -618,11 +614,6 @@ body.dark-mode .stats {
   }
   body .stat-number span {
     font-size: var(--font-xxl) !important;
-  }
-}
-@media screen and (min-width: 500px) and (max-width: 768px) {
-  body .intro-text p {
-    padding: 0 15vw;
   }
 }
 @media screen and (min-width: 769px) and (max-width: 1024px) {
