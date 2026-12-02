@@ -59,7 +59,7 @@
     overflow: hidden;
   }
   body .navbar-logo h1 {
-    font-size: var(--font-l) !important;
+    font-size: var(--font-m) !important;
     font-weight: 700;
     letter-spacing: -0.05rem;
   }

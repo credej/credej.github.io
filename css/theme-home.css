@@ -430,8 +430,10 @@ body.dark-mode .stats {
     text-align: center;
     justify-content: center;
   }
+  body .category-links i {
+    display: none;
+  }
   body .category-links a {
-    display: block;
     font-family: "Courier Prime", monospace;
     font-size: var(--font-l);
     line-height: 1.4rem;
@@ -440,6 +442,7 @@ body.dark-mode .stats {
     -webkit-text-decoration: underline dotted;
     -moz-hyphens: none;
     -webkit-hyphens: none;
+    width: 100%;
   }
   body .category-sub {
     padding: 48px 0;
