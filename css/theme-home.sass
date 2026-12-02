@@ -114,19 +114,10 @@ body
     h1
       color: white
       font-family: "Courier Prime", monospace
-      letter-spacing: 0.8rem
+      letter-spacing: 1.8rem
       text-transform: uppercase
-      overflow-wrap: break-word
-      -webkit-hyphens: auto
-      -moz-hyphens: auto
-      -ms-hyphens: auto
-      hyphens: auto
-      /* Minimum word length (6), chars before break (3), chars after break (2) */
-      -webkit-hyphenate-limit-before: 3
-      -webkit-hyphenate-limit-after: 2
-      hyphenate-limit-chars: 6 3 2
-      /* Prevent more than 2 hyphenated lines in a row */
-      hyphenate-limit-lines: 2
+      white-space: pre-wrap
+      word-break: break-word
     i
       text-align: center
 
@@ -394,13 +385,14 @@ body.dark-mode
       border: none
       border-radius: 0
       box-shadow: none !important
-      padding: 48px
+      padding: 72px 48px
 
     .category-excerpt
       text-align: center
       p
-        font-size: var(--font-l)
+        font-size: var(--font-m)
         letter-spacing: -0.1rem
+        line-height: 1.5rem
       a
         font-size: var(--font-l)
     
@@ -411,11 +403,11 @@ body.dark-mode
       a
         display: block
         font-family: "Courier Prime", monospace
-        font-size: var(--font-xxl)
-        line-height: 1.6rem
-        opacity: 1 
-        padding: 12px 0
-        text-decoration-style: underline dotted
+        font-size: var(--font-l)
+        line-height: 1.4rem
+        // opacity: 1 
+        padding: 10px 0
+        text-decoration: underline dotted
         -webkit-text-decoration: underline dotted
         -moz-hyphens: none
         -webkit-hyphens: none
