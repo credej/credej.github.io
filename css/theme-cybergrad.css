@@ -41,8 +41,15 @@ body .badge img {
 body .badge img:hover {
   transform: scale(1.1);
 }
+body .back-to-top span,
+body .back-to-top i {
+  color: #41A392;
+}
 body .border-blue {
   border-image: linear-gradient(to bottom, #5EEAD4 5%, #fff 40%, #5EEAD4 95%) 1;
+}
+body #cybergrad-img-1:target {
+  position: absolute;
 }
 body .footer-quick-links a {
   color: #41A392;
@@ -60,13 +67,11 @@ body .footer-quick-links span {
 body .img-gallery {
   margin: 48px 0 0;
 }
-body .img-fullsize figcaption {
+body .img-fullsize figcaption,
+body .l-container figcaption {
   color: #265E55;
   font-size: var(--font-l);
   text-shadow: var(--text-shadow-1);
-}
-body .img-fullsize img {
-  border: 2px solid var(--color-cyber-bg);
 }
 body .menu-category-title h2 {
   text-shadow: var(--text-shadow-2);
@@ -142,6 +147,9 @@ body .project-title i {
 body .project-title span {
   color: var(--color-white);
 }
+body .project-title-container i {
+  color: #0ED7B8;
+}
 
 /* DARK */
 body.dark-mode {
@@ -162,9 +170,6 @@ body.dark-mode .footer-quick-links i {
 }
 body.dark-mode .footer-quick-links span {
   color: var(--color-grey-5);
-}
-body.dark-mode .img-fullsize img {
-  border: 2px solid var(--color-cyber-bg);
 }
 body.dark-mode .img-fullsize figcaption {
   animation: pulsate-blue 0.11s ease-in-out infinite alternate;

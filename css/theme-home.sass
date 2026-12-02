@@ -22,14 +22,6 @@
   display: flex
   break-inside: avoid-column
 
-.category-sub-title
-  color: var(--color-white) 
-  display: flex
-  align-items: flex-end
-  font-family: "Reddit Mono", monospace 
-
-
-
 body
   background-color: #5456F7
 
@@ -40,7 +32,6 @@ body
     font-size: var(--font-m)
     // padding: 72px !important
     a
-      font-size: var(--font-xl)
       font-weight: 900
       overflow-wrap: break-word
       word-wrap: break-word
@@ -100,47 +91,22 @@ body
       margin-right: 12px
 
   .category-sub
-    filter: grayscale(0.25)
     &:hover
       animation: blinker 1s linear infinite
       filter: grayscale(0)
       opacity: 1
-      .blue-hover
-        h2
-          color: var(--color-blue-2) !important
-      .green-hover
-        h2
-          color: var(--color-green) !important
-      .red-hover
-        h2
-          color: var(--color-red) !important
-      .orange-hover
-        h2
-          color: var(--color-orange) !important
-      .yellow-hover
-        h2
-          color: var(--color-yellow) !important
-      .purple-hover
-        h2
-          color: #9697FF !important
     &:active
-      opacity: 0.9 !important
+      opacity: 0.72 !important
 
   .category-sub-excerpt
     p
       align-items: stretch
       color: var(--color-white)
       cursor: pointer
-      font-size: var(--font-xxl)
+      font-size: var(--font-l)
       font-weight: 300
       line-height: 2.4rem
       padding: 4px 0
-
-  .category-sub-title
-    h2
-      font-size: var(--font-xxxl)
-      padding: 8px 0
-      text-shadow: var(--text-shadow-2)
 
   .category-title
     display: flex
@@ -174,7 +140,7 @@ body
     border-top: 2px dashed var(--color-grey-1)
 
   .footer-text-thanks
-    padding: 96px 0 36px
+    padding: 36px 0 
     text-align: center
     h1
       color: var(--color-white)    
@@ -341,17 +307,6 @@ body
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 /* HOME PAGE - DARK THEME */
 
 body.dark-mode 
@@ -431,19 +386,6 @@ body.dark-mode
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 /* MEDIA QUERIES */
 
 @media screen and (min-width: 201px) and (max-width: 768px)
@@ -478,37 +420,10 @@ body.dark-mode
         -moz-hyphens: none
         -webkit-hyphens: none
 
-    // .category-excerpt,
-    // .category-sub-title,
-    // .category-sub-excerpt p
-    //   padding: 0 48px
-    //   word-break: normal     /* Prevent breaking words anywhere */
-    //   overflow-wrap: normal    /* Prevent breaking long strings or URLs */
-    //   hyphens: none
-
-
     .category-sub
-      filter: grayscale(0.0)
-      opacity: 1.0 !important
       padding: 48px 0
-      .blue-hover
-        h2
-          color: var(--color-blue-2)
-      .green-hover
-        h2
-          color: var(--color-green)
-      .red-hover
-        h2
-          color: var(--color-red)
-      .orange-hover
-        h2
-          color: var(--color-orange)
-      .yellow-hover
-        h2
-          color: var(--color-yellow)
-      .purple-hover
-        h2
-          color: var(--color-purple)
+      h2
+        text-align: center
 
     .category-sub-banner
       img
@@ -524,13 +439,6 @@ body.dark-mode
         line-height: 1.4em
         padding: 12px
         text-align: center
-
-    .category-sub-title
-      justify-content: center
-      text-align: center
-      h2
-        line-height: 1.4em
-        font-size: var(--font-xxxl)
 
     .category-title
       display: flex
@@ -574,11 +482,8 @@ body.dark-mode
       a
         font-size: var(--font-xl) 
 
-    .footer-text-thanks
-      padding: 12px 0 !important
-
-    .footer-text-thanks
-      padding: 96px 0 0
+    .footer
+      padding: 36px 0
 
     .intro-icons
       i
@@ -619,7 +524,7 @@ body.dark-mode
     .category
       margin: 48px 0
       max-width: 920px !important
-      padding: 48px 0 !important
+      padding: 48px
 
     .category-excerpt
       p
@@ -642,7 +547,6 @@ body.dark-mode
     .category-links,
     .category-title,
     .category-excerpt,
-    .category-sub-title,
     .category-sub-excerpt p
       padding: 0 48px
       word-break: normal     /* Prevent breaking words anywhere */
@@ -660,13 +564,6 @@ body.dark-mode
       p
         font-size: var(--font-xxl)
         line-height: 2.2rem
-
-    .category-sub-title
-      display: flex
-      align-items: center
-      justify-content: center
-      h2
-        font-size: var(--font-5xl) !important
 
     .category-title
       display: flex
@@ -700,77 +597,62 @@ body.dark-mode
 
 
 
-
-
-
-
 @media screen and (min-width: 1025px) and (max-width: 1366px)
+  body
+    .category
+      margin: 48px 0
+      padding: 48px !important
 
-  .category
-    margin: 48px 0
-    padding: 48px !important
+    .category-links,
+    .category-title,
+    .category-excerpt,
+    .category-sub-excerpt p
+      word-break: normal     /* Prevent breaking words anywhere */
+      overflow-wrap: normal    /* Prevent breaking long strings or URLs */
+      hyphens: none
 
-  .category-links,
-  .category-title,
-  .category-excerpt,
-  .category-sub-title,
-  .category-sub-excerpt p
-    word-break: normal     /* Prevent breaking words anywhere */
-    overflow-wrap: normal    /* Prevent breaking long strings or URLs */
-    hyphens: none
+    .category-excerpt p
+      font-size: var(--font-l)
 
-  .category-excerpt p
-    font-size: var(--font-l)
+    .category-links
+      padding: 8px 0 48px
+      a
+        font-size: var(--font-l)
+        opacity: 1 !important
 
-  .category-links
-    padding: 8px 0 48px
-    a
-      opacity: 1 !important
+    .category-sub
+      filter: grayscale(0)
+      opacity: 1.0
 
-  .category-sub
-    filter: grayscale(0)
-    opacity: 1.0
+    .category-sub-excerpt
+      padding: 12px 0
+      p
+        line-height: 2rem !important
 
-  .category-sub-excerpt
-    padding: 12px 0
-    p
-      line-height: 2rem !important
+    .category-sub-excerpt
+      h2
+        font-size: var(--font-xxxl)
 
-  .category-sub-excerpt,
-  .category-sub-title
-    h2
-      font-size: var(--font-xxxl)
+    .category-title 
+      h1
+        font-size: var(--font-7xl)
+      i
+        padding: 0 24px 4px 0
+        font-size: var(--font-xxxxl) 
 
-  .category-sub-title
-    h2
-      font-size: var(--font-5xl) !important 
+    .intro-icons 
+      i
+        font-size: var(--font-xxxxl) !important
 
-  .category-title 
-    h1
-      font-size: var(--font-7xl)
-    i
-      padding: 0 24px 4px 0
-      font-size: var(--font-xxxxl) 
+    .intro-text
+      p
+        font-size: var(--font-xl)
 
-  .intro-icons 
-    i
-      font-size: var(--font-xxxxl) !important
+    .stat
+      padding: 48px !important
 
-  .intro-text
-    p
-      font-size: var(--font-xl)
-
-  .stat
-    padding: 48px !important
-
-  .stat-container
-    flex-direction: column !important
-
-
-
-
-
-
+    .stat-container
+      flex-direction: column !important
 
 
 
@@ -779,9 +661,7 @@ body.dark-mode
 /* CONSIDER SPLITTING 1280-1979 MEDIA QUERY INTO TWO */
 
 @media screen and (min-width: 1367px) and (max-width: 1980px)
-
   body
-
     .category
       margin: 72px 0
       padding: 72px
@@ -803,12 +683,6 @@ body.dark-mode
       p
         font-size: var(--font-l)
         line-height: 1.8rem 
-
-
-    .category-sub-title
-      h2
-        font-size: var(--font-xxxl) !important
-        line-height: 3rem 
 
     .category-title
       h1
@@ -834,68 +708,52 @@ body.dark-mode
 
 
 
-
-
-
-
-
-
 @media screen and (min-width: 1981px) and (max-width: 2160px)
+  body
+    .category
+      margin: 72px 0
+      padding: 80px 120px
+      a
+        font-size: var(--font-xxxl) !important
 
-  .category
-    margin: 72px 0
-    padding: 80px 120px
-    a
-      font-size: var(--font-xxxl) !important
+    .category-excerpt
+      p
+        font-size: var(--font-xxl)
+        margin-top: -8px
 
-  .category-excerpt
-    p
-      font-size: var(--font-xxl)
-      margin-top: -8px
+    .category-links
+      padding: 8px 0 48px
+      a
+        font-size: var(--font-xxl) !important
 
-  .category-links
-    padding: 8px 0 48px
-    a
-      font-size: var(--font-xxl) !important
+    .category-sub-excerpt
+      p
+        font-size: var(--font-xl)
+        line-height: 2rem
 
-  .category-sub-excerpt
-    p
-      font-size: var(--font-xl)
-      line-height: 2rem
+    .category-title 
+      i
+        font-size: var(--font-xxxxl) 
+        padding: 0 24px 4px 0
+      h1
+        font-size: var(--font-10xl) 
 
-  .category-sub-title
-    h2
-      font-size: var(--font-7xl) !important
+    .intro
+      text-align: justify
+      p
+        font-size: var(--font-xl)
 
-  .category-title 
-    i
-      font-size: var(--font-xxxxl) 
-      padding: 0 24px 4px 0
-    h1
-      font-size: var(--font-10xl) 
+    .intro-icons 
+      i
+        font-size: var(--font-xxxl) !important
 
-  .intro
-    text-align: justify
-    p
-      font-size: var(--font-xl)
+    .intro-text
+      p
+        font-size: var(--font-xxl) !important
+        line-height: 2.4rem !important
 
-  .intro-icons 
-    i
-      font-size: var(--font-xxxl) !important
-
-  .intro-text
-    p
-      font-size: var(--font-xxl) !important
-      line-height: 2.4rem !important
-
-  .site-main
-    padding: 0 12vw
-
-
-
-
-
-
+    .site-main
+      padding: 0 12vw
 
 
 
@@ -917,10 +775,6 @@ body.dark-mode
       line-height: 2.8rem
       a
         font-size: var(--font-xxl)
-
-    .category-sub-title
-      h2
-        font-size: var(--font-5xl) 
 
     .category-title
       i

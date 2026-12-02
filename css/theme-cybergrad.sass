@@ -37,8 +37,17 @@ body
       &:hover
         transform: scale(1.1)
 
+  .back-to-top
+    span,
+    i
+      color: #41A392
+
   .border-blue
     border-image: linear-gradient(to bottom, #5EEAD4 5%, #fff 40%, #5EEAD4 95%) 1
+
+  #cybergrad-img-1
+    &:target
+      position: absolute
 
   .footer-quick-links
     a
@@ -54,13 +63,12 @@ body
   .img-gallery
     margin: 48px 0 0
 
-  .img-fullsize
+  .img-fullsize,
+  .l-container
     figcaption
       color: #265E55
       font-size: var(--font-l)
       text-shadow: var(--text-shadow-1)
-    img
-      border: 2px solid var(--color-cyber-bg)
 
   .menu-category-title
     h2
@@ -134,7 +142,9 @@ body
     span
       color: var(--color-white)
 
-
+  .project-title-container
+    i
+      color: #0ED7B8
 
 /* DARK */
 
@@ -158,8 +168,6 @@ body.dark-mode
       color: var(--color-grey-5)
 
   .img-fullsize
-    img
-      border: 2px solid var(--color-cyber-bg)
     figcaption
       animation: pulsate-blue 0.11s ease-in-out infinite alternate
       color: var(--color-white)
