@@ -118,6 +118,9 @@ body
       text-transform: uppercase
       white-space: pre-wrap
       word-break: break-word
+      hyphens: auto
+      -webkit-hyphens: auto
+      -ms-hyphens: auto
     i
       text-align: center
 
@@ -446,10 +449,6 @@ body.dark-mode
         line-height: 2.6rem
         letter-spacing: 0.52rem
         padding: 12px 0
-        hyphens: none 
-        -webkit-hyphens: none
-        -moz-hyphens: none
-        -ms-hyphens: none
         text-align: center
         min-width: 0
         &:after
@@ -539,7 +538,6 @@ body.dark-mode
         padding: 4px 0
 
     .category-links,
-    .category-title,
     .category-excerpt,
     .category-sub-excerpt p
       padding: 0 48px

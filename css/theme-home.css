@@ -132,6 +132,9 @@ body .category-title h1 {
   text-transform: uppercase;
   white-space: pre-wrap;
   word-break: break-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  -ms-hyphens: auto;
 }
 body .category-title i {
   text-align: center;
@@ -478,10 +481,6 @@ body.dark-mode .stats {
     line-height: 2.6rem;
     letter-spacing: 0.52rem;
     padding: 12px 0;
-    hyphens: none;
-    -webkit-hyphens: none;
-    -moz-hyphens: none;
-    -ms-hyphens: none;
     text-align: center;
     min-width: 0;
   }
@@ -574,7 +573,6 @@ body.dark-mode .stats {
     padding: 4px 0;
   }
   body .category-links,
-  body .category-title,
   body .category-excerpt,
   body .category-sub-excerpt p {
     padding: 0 48px;
