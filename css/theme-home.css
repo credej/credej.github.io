@@ -336,7 +336,7 @@ body.dark-mode .category {
   box-shadow: var(--box-shadow-2);
 }
 body.dark-mode .category-sub-excerpt p {
-  color: var(--color-grey-2);
+  color: var(--color-grey-5);
 }
 body.dark-mode .contact .category-excerpt p {
   color: var(--color-grey-3);
@@ -412,7 +412,7 @@ body.dark-mode .stats {
     border-radius: 0;
     box-shadow: none !important;
     margin: 36px 0;
-    padding: 72px 48px 24px;
+    padding: 72px 48px 0;
   }
   body .category-excerpt {
     text-align: center;
@@ -448,6 +448,7 @@ body.dark-mode .stats {
     padding: 48px 0;
   }
   body .category-sub h2 {
+    font-size: var(--font-xl);
     text-align: center;
   }
   body .category-sub-banner img {
@@ -473,7 +474,7 @@ body.dark-mode .stats {
   }
   body .category-title h1 {
     display: flex;
-    font-size: var(--font-5xl);
+    font-size: var(--font-6xl);
     line-height: 2.6rem;
     letter-spacing: 0.52rem;
     padding: 12px 0;

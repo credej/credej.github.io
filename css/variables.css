@@ -260,28 +260,28 @@ body.dark-mode .border-blue {
   border-image: linear-gradient(to bottom, #101010 5%, #7FFFD4 40%, #101010 95%) 1;
 }
 body.dark-mode .border-green {
-  border-image: linear-gradient(to bottom, #101010 0%, #2FF8A0 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #2FF8A0 40%, #101010 90%) 1;
 }
 body.dark-mode .border-red {
-  border-image: linear-gradient(to bottom, #101010 0%, #FF005E 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #FF005E 40%, #101010 90%) 1;
 }
 body.dark-mode .border-orange {
-  border-image: linear-gradient(to bottom, #101010 0%, #F97143 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #F97143 40%, #101010 90%) 1;
 }
 body.dark-mode .border-yellow {
-  border-image: linear-gradient(to bottom, #101010 0%, #C8E501 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #C8E501 40%, #101010 90%) 1;
 }
 body.dark-mode .border-purple {
-  border-image: linear-gradient(to bottom, #101010 0%, #878EFE 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #878EFE 40%, #101010 90%) 1;
 }
 body.dark-mode .border-white {
-  border-image: linear-gradient(to bottom, #101010 0%, #ececec 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #ececec 40%, #101010 90%) 1;
 }
 body.dark-mode .border-grey {
-  border-image: linear-gradient(to bottom, #101010 0%, #C8C8C8 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #C8C8C8 40%, #101010 90%) 1;
 }
 body.dark-mode .border-black {
-  border-image: linear-gradient(to bottom, #101010 0%, #000 40%, #101010 100%) 1;
+  border-image: linear-gradient(to bottom, #101010 10%, #000 40%, #101010 90%) 1;
 }
 
 /* FONT EFFECTS */

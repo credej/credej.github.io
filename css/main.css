@@ -5,6 +5,18 @@
   padding: 0;
 }
 
+html {
+  scrollbar-width: none;
+}
+
+body {
+  -ms-overflow-style: none;
+}
+
+body::-webkit-scrollbar, body::-webkit-scrollbar-button {
+  display: none;
+}
+
 p {
   font-size: var(--font-m);
 }
