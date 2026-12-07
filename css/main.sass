@@ -6,7 +6,7 @@
 
 html 
   scrollbar-width: none 
-  
+
 body 
   -ms-overflow-style: none 
 
@@ -169,6 +169,25 @@ body
 
   /* BACK TO TOP BUTTON */
 
+  // .back-to-top-mobile
+  //   .back-to-top-theme
+  //     padding-right: 12px
+  //     position: flex
+  //     justify-content: flex-end
+
+
+
+  .back-to-top
+    .back-to-top-theme
+      bottom: 8.8rem
+      left: 0.5rem
+    .back-to-top-arrow
+      bottom: 2.3rem
+      left: 2rem
+    .back-to-top-home
+      bottom: 6.3rem
+      left: 2rem
+
   .back-to-top
     position: fixed
     display: inline-flex
@@ -182,25 +201,19 @@ body
     z-index: 9998
 
   .back-to-top-theme
-    bottom: 8.8rem
     opacity: 0.5
-    left: 0.5rem
     font-size: 1.2rem
 
   .back-to-top-arrow
     // background-color: #000
-    bottom: 2.3rem
     color: #fff
     opacity: 0.3
-    left: 2rem
     font-size: 1.8rem
 
   .back-to-top-home
     // background-color: #000
-    bottom: 6.3rem
     color: #fff
     opacity: 0.3
-    left: 2rem
     span
       font-size: 1.8rem
 
@@ -268,7 +281,6 @@ body
         border: 3px solid var(--color-white)
         border-radius: 8px 0 8px 0
         color: var(--color-remedy-green-light)
-
 
   .header-simple
     // padding: 172px 0 0
@@ -434,14 +446,19 @@ body
     // -webkit-box-shadow: 10px -10px 54px -4px rgba(0,0,0,0.77)
     // -moz-box-shadow: 10px -10px 54px -4px rgba(0,0,0,0.77)
 
+  .back-to-top
+    #navbar-theme-toggle
+      bottom: 1.75rem
+      left: 1.88rem
+
+
+
   #navbar-theme-toggle
     background: transparent
     border: none
-    bottom: 1.75rem
     display: block
     fill: var(--color-yellow) 
     height: 2rem
-    left: 1.88rem
     position: absolute
     width: 2rem
     -webkit-animation: fadein 1s linear 1 normal forwards

@@ -171,6 +171,18 @@ body .anchor {
 body {
   /* BACK TO TOP BUTTON */
 }
+body .back-to-top .back-to-top-theme {
+  bottom: 8.8rem;
+  left: 0.5rem;
+}
+body .back-to-top .back-to-top-arrow {
+  bottom: 2.3rem;
+  left: 2rem;
+}
+body .back-to-top .back-to-top-home {
+  bottom: 6.3rem;
+  left: 2rem;
+}
 body .back-to-top {
   position: fixed;
   display: inline-flex;
@@ -184,23 +196,17 @@ body .back-to-top {
   z-index: 9998;
 }
 body .back-to-top-theme {
-  bottom: 8.8rem;
   opacity: 0.5;
-  left: 0.5rem;
   font-size: 1.2rem;
 }
 body .back-to-top-arrow {
-  bottom: 2.3rem;
   color: #fff;
   opacity: 0.3;
-  left: 2rem;
   font-size: 1.8rem;
 }
 body .back-to-top-home {
-  bottom: 6.3rem;
   color: #fff;
   opacity: 0.3;
-  left: 2rem;
 }
 body .back-to-top-home span {
   font-size: 1.8rem;
@@ -429,14 +435,16 @@ body #navbar {
   -webkit-backdrop-filter: blur(187px);
   overflow-y: none;
 }
+body .back-to-top #navbar-theme-toggle {
+  bottom: 1.75rem;
+  left: 1.88rem;
+}
 body #navbar-theme-toggle {
   background: transparent;
   border: none;
-  bottom: 1.75rem;
   display: block;
   fill: var(--color-yellow);
   height: 2rem;
-  left: 1.88rem;
   position: absolute;
   width: 2rem;
   -webkit-animation: fadein 1s linear 1 normal forwards;
