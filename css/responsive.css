@@ -231,7 +231,10 @@ body .section-header {
   text-align: center;
 }
 body .site {
-  margin-top: 96px;
+  margin-top: 48px;
+}
+body .site-main {
+  margin: 48px 0;
 }
 body .stat {
   margin: 48px 0;
