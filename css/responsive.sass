@@ -10,6 +10,20 @@
 
 body
 
+  .back-to-top 
+    #navbar-theme-toggle
+      left: 0.88rem
+
+  .back-to-top-desktop
+    .back-to-top-home
+      left: 0.88rem
+
+  .back-to-top-desktop
+    .back-to-top-arrow
+      left: 1rem
+
+
+
   .back-to-top-container
     display: flex
     justify-content: center
@@ -49,13 +63,6 @@ body
     i
       margin: 0 !important
 
-  .hide-mobile
-    display: none 
-    // .img-gallery
-    //   display: none
-    // .img-gallery-small
-    //   display: none
-  
   #navbar-menu-expanded
     height: 100vh
     left: 0
@@ -91,10 +98,16 @@ body
     text-align: right
 
   .navbar-menu-category-title
+    display: flex
     justify-content: flex-end
     h2
       color: #fff !important
       font-size: var(--font-xxl)
+      line-height: 2.2rem
+      letter-spacing: -0.1rem
+      text-align: right
+    i
+      text-align: right
 
   .navbar-menu-list
     a
