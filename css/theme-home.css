@@ -495,6 +495,9 @@ body.dark-mode .stats {
     margin-bottom: 4px;
     padding: 0;
   }
+  body .site-main {
+    padding-top: 120px;
+  }
   body .intro-icons {
     justify-content: center;
   }
@@ -526,9 +529,6 @@ body.dark-mode .stats {
   body .stats h1,
   body .stat {
     text-align: center;
-  }
-  body .site-main {
-    padding: 120px 0 0;
   }
   body .stat {
     padding: 48px !important;
@@ -781,9 +781,6 @@ body.dark-mode .stats {
     font-size: var(--font-xxl) !important;
     line-height: 2.4rem !important;
   }
-  body .site-main {
-    padding: 0 12vw;
-  }
 }
 @media screen and (min-width: 2161px) {
   body .category {
@@ -820,8 +817,5 @@ body.dark-mode .stats {
   body .intro-text p {
     font-size: var(--font-xxl) !important;
     line-height: 2.4rem !important;
-  }
-  body .site-main {
-    padding: 0 15vw;
   }
 }
