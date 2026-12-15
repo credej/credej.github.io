@@ -2,9 +2,8 @@ class Header extends HTMLElement {
 
   connectedCallback() {
     this.innerHTML = `
-      <nav id="navbar" class="fade-in">
+      <nav id="navbar-top" class="fade-in">
          <div class="navbar">
-
             <div class="navbar-logo flex">
                <a href="/index.html" class="effect-glitch">
                   <div id="hover-element"><h1>software<span class="navbar-logo-spacer">@</span>ndotherstuff:~$ <span class="navbar-logo-cursor"></span></h1></div>
@@ -12,21 +11,20 @@ class Header extends HTMLElement {
                </a>
             </div>
 
-            <button id="navbar-menu">
+            <button id="navbar-top-menu">
                <div class="navbar-menu">
                   <i class="iconoir-menu"></i>
                </div>
             </button>
-
          </div>
          
-         <div id="navbar-menu-expanded" class="hidden fade-in">
+         <div id="navbar-top-menu-container" class="hidden fade-in">
 
             <div class="navbar-menu-expanded">
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
 
-                     <div class="navbar-menu-category-title">
+                     <div class="navbar-menu-cat-title">
                         <i class="iconoir-laptop-dev-mode blue"></i>
                         <h2>Software UI/UX</h2>
                      </div>
@@ -42,9 +40,9 @@ class Header extends HTMLElement {
                   </div>
                </div>
 
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
-                     <div class="navbar-menu-category-title">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
+                     <div class="navbar-menu-cat-title">
                         <i class="iconoir-edit-pencil green"></i>
                         <h2>Design</em></h2>
                      </div>
@@ -55,10 +53,10 @@ class Header extends HTMLElement {
                   </div>
                </div>
 
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
 
-                     <div class="navbar-menu-category-title">
+                     <div class="navbar-menu-cat-title">
                         <i class="iconoir-cpu red"></i>
                         <h2>Gadgets</h2>
                      </div>
@@ -76,10 +74,10 @@ class Header extends HTMLElement {
             </div>
 
             <div class="navbar-menu-expanded">
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
 
-                     <div class="navbar-menu-category-title">
+                     <div class="navbar-menu-cat-title">
                         <i class="iconoir-cpu orange"></i>
                         <h2>DIY</h2>
                      </div>
@@ -92,28 +90,28 @@ class Header extends HTMLElement {
                   </div>
                </div>
 
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
 
-                     <div class="navbar-menu-category-title">
+                     <div class="navbar-menu-cat-title">
                         <i class="iconoir-leaf yellow"></i>
-                        <h2>Recipes & Remedies</h2>
+                        <h2>Health</h2>
                      </div>
 
                      <div class="navbar-menu-list yellow">
                        <a href="/pages/health/recipes/index.html" target=_self>Recipe Book</a>
                        <a href="/pages/health/remedies/index.html" target=_self>Home Remedies</a>
-                       <a style="opacity: 0.01;' href="/pages/otherstuff/fooddeals/index.html" target=_self>Food Deals</a>
+                       <a style="opacity: 0.01;" href="/pages/health/fooddeals/index.html" target=_self>Food Deals</a>
                      </div>
                      
                   </div>
                </div>
 
-               <div class="navbar-menu-category-container">
-                  <div class="navbar-menu-category">
+               <div class="navbar-menu-cat-container">
+                  <div class="navbar-menu-cat">
 
-                     <div class="navbar-menu-category-title">
-                        <i class="iconoir-leaf purple"></i>
+                     <div class="navbar-menu-cat-title">
+                        <i class="iconoir-bookmark-book purple"></i>
                         <h2>Other Stuff</h2>
                      </div>
 
@@ -133,22 +131,22 @@ class Header extends HTMLElement {
 
       <!--  LEFT SIDEBAR MENU -->
 
-      <div class="back-to-top-container">
+      <div id="navbar-side">
          <div class="back-to-top-desktop">
-            <a class="back-to-top back-to-top-theme" aria-label="Back to top">
+            <a class="back-to-top back-to-top-theme">
                <button id="navbar-theme-toggle">
                   <svg class="cs-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" style="enable-background:new 0 0 480 480" xml:space="preserve"><path d="M459.782 347.328c-4.288-5.28-11.488-7.232-17.824-4.96-17.76 6.368-37.024 9.632-57.312 9.632-97.056 0-176-78.976-176-176 0-58.4 28.832-112.768 77.12-145.472 5.472-3.712 8.096-10.4 6.624-16.832S285.638 2.4 279.078 1.44C271.59.352 264.134 0 256.646 0c-132.352 0-240 107.648-240 240s107.648 240 240 240c84 0 160.416-42.688 204.352-114.176 3.552-5.792 3.04-13.184-1.216-18.496z"/></svg>
                   <img class="cs-moon" aria-hidden="true" src="https://csimg.nyc3.digitaloceanspaces.com/Contact-Page/sun.svg" decoding="async" alt="sun" width="12" height="12">
                </button>
             </a>
 
-            <button id="navbar-theme-toggle">
-               <a href="/index.html" class="back-to-top back-to-top-home" aria-label="Back to top">
+            <button id="">
+               <a href="/index.html" class="back-to-top back-to-top-home">
                   <span class="material-symbols-outlined">home</span>
                </a>
             </button>
 
-            <a href="#top" class="back-to-top back-to-top-arrow" aria-label="Back to top">
+            <a href="#top" class="back-to-top back-to-top-arrow">
                <i class="iconoir-arrow-up"></i>
             </a>
          </div>
@@ -165,8 +163,8 @@ class Header extends HTMLElement {
       document.addEventListener('DOMContentLoaded', function() {
 
          // Mobile Menu Toggle
-         const menuBtn = document.getElementById("navbar-menu");
-         const mobileMenu = document.getElementById("navbar-menu-expanded");
+         const menuBtn = document.getElementById("navbar-top");
+         const mobileMenu = document.getElementById("navbar-top-menu-container");
 
          menuBtn.addEventListener("click", () => {
             mobileMenu.classList.toggle("hidden");

@@ -13,11 +13,6 @@
   body .back-to-top-desktop .back-to-top-arrow {
     left: 1rem;
   }
-  body .back-to-top-container {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-  }
   body .footer-categories {
     padding: 24px;
   }
@@ -53,17 +48,17 @@
   body .hide-mobile {
     display: none;
   }
-  body #navbar-menu-expanded {
+  body #navbar-top-menu-container {
     height: 100vh;
     left: 0;
     overflow-y: auto;
     padding: 24px 0;
     padding-bottom: 150px;
   }
-  body #navbar {
+  body #navbar-top {
     overflow: scroll;
   }
-  body #navbar,
+  body #navbar-top,
   body .project-header,
   body .site-main {
     padding-left: 7.5vw;
@@ -82,22 +77,22 @@
     box-sizing: border-box;
     flex-direction: column;
   }
-  body .navbar-menu-category-container {
+  body .navbar-menu-cat-container {
     padding: 24px 0;
     text-align: right;
   }
-  body .navbar-menu-category-title {
+  body .navbar-menu-cat-title {
     display: flex;
     justify-content: flex-end;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff !important;
     font-size: var(--font-xxl);
     line-height: 2.2rem;
     letter-spacing: -0.1rem;
     text-align: right;
   }
-  body .navbar-menu-category-title i {
+  body .navbar-menu-cat-title i {
     text-align: right;
   }
   body .navbar-menu-list a {
@@ -294,7 +289,7 @@
   body .project-title h1 {
     text-align: center;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff;
     font-size: var(--font-l) !important;
     font-weight: 900;
@@ -320,7 +315,7 @@
   body .project-title i {
     margin: 0 0 12px;
   }
-  body #navbar,
+  body #navbar-top,
   body .site-main {
     padding: 0 7.5vw !important;
   }
@@ -329,7 +324,7 @@
   body a > .blue > :first-child {
     padding: 0 12px 0 0;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff;
     font-size: var(--font-xl) !important;
     font-weight: 900;
@@ -341,7 +336,7 @@
   body .navbar-logo h1 {
     font-size: var(--font-l);
   }
-  body #navbar,
+  body #navbar-top,
   body .site-main {
     padding: 0 12.5vw;
   }
@@ -391,7 +386,7 @@
     justify-content: center;
     align-items: center;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff;
     font-size: var(--font-xxxl) !important;
     font-weight: 900;
@@ -403,7 +398,7 @@
   body .navbar-logo h1 {
     font-size: var(--font-xl);
   }
-  body #navbar,
+  body #navbar-top,
   body .site-main {
     padding: 0 15vw;
   }
@@ -442,10 +437,10 @@
   body .header-simple-title h1 {
     font-size: var(--font-9xl);
   }
-  body #navbar {
+  body #navbar-top {
     padding: 0 12vw;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff;
     font-size: var(--font-xxl) !important;
     font-weight: 900;
@@ -507,10 +502,10 @@
   body .header-simple-title h1 {
     font-size: var(--font-9xl);
   }
-  body #navbar {
+  body #navbar-top {
     padding: 0 15vw;
   }
-  body .navbar-menu-category-title h2 {
+  body .navbar-menu-cat-title h2 {
     color: #fff;
     font-size: var(--font-xxl) !important;
     font-weight: 900;

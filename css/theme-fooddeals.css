@@ -1,4 +1,4 @@
-#navbar {
+#navbar-top {
   border: 1px solid green !important;
   display: none !important;
 }
@@ -98,6 +98,7 @@ body {
   color: var(--color-grey-3);
   display: flex;
   flex-direction: column;
+  justify-content: center;
   padding: 0 24px;
 }
 .header-simple-title h1 {
@@ -112,20 +113,19 @@ body {
   text-shadow: var(--text-shadow-4);
   text-transform: lowercase;
 }
-.header-simple-title img {
-  padding: 8px 0;
-}
-.header-simple-title span {
-  color: #E79090;
-  font-size: var(--font-9xl);
-}
-
 .header-simple-title p {
   color: var(--color-grey-3);
   font-size: var(--font-xl);
   font-family: "Playwrite NZ", cursive;
   padding: 0;
   text-shadow: var(--text-shadow-3);
+}
+.header-simple-title img {
+  padding: 8px 0;
+}
+.header-simple-title span {
+  color: #E79090;
+  font-size: var(--font-9xl);
 }
 
 .navbar-menu i {
