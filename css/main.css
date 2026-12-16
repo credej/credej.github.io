@@ -513,6 +513,7 @@ body .page-title {
 }
 body .project-header {
   font-family: "Yellowtail", monospace;
+  margin-top: 160px;
 }
 body .project-header p {
   font-size: var(--font-m);
