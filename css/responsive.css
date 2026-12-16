@@ -4,13 +4,13 @@
   }
 }
 @media screen and (min-width: 201px) and (max-width: 768px) {
-  body .back-to-top #navbar-theme-toggle {
+  body #navbar-side #navbar-theme-toggle {
     left: 0.88rem;
   }
-  body .back-to-top-desktop .back-to-top-home {
+  body #navbar-side .back-to-top-home {
     left: 0.88rem;
   }
-  body .back-to-top-desktop .back-to-top-arrow {
+  body #navbar-side .back-to-top-arrow {
     left: 1rem;
   }
   body .footer-categories {
