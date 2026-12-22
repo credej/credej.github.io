@@ -4,14 +4,14 @@
   }
 }
 @media screen and (min-width: 201px) and (max-width: 768px) {
-  body #navbar-side .navbar-side-theme {
-    left: 0.8rem;
+  body #navbar-side #navbar-theme-toggle {
+    left: 0.88rem;
   }
-  body #navbar-side .navbar-side-home {
-    left: 0.5rem;
+  body #navbar-side .back-to-top-home {
+    left: 0.88rem;
   }
-  body #navbar-side .navbar-side-arrow {
-    left: 0.5rem;
+  body #navbar-side .back-to-top-arrow {
+    left: 1rem;
   }
   body .footer-categories {
     padding: 24px;
@@ -372,7 +372,7 @@
   }
 }
 @media screen and (min-width: 1367px) and (max-width: 1980px) {
-  body .navbar-side-mobile {
+  body .back-to-top-mobile {
     display: none;
   }
   body a > .blue > :first-child {
@@ -428,7 +428,7 @@
   }
 }
 @media screen and (min-width: 1981px) and (max-width: 2160px) {
-  body .navbar-side-mobile {
+  body .back-to-top-mobile {
     display: none;
   }
   body a > .blue > :first-child {
@@ -493,7 +493,7 @@
   }
 }
 @media screen and (min-width: 2161px) {
-  body .navbar-side-mobile {
+  body .back-to-top-mobile {
     display: none;
   }
   body a > .blue > :first-child {

@@ -536,13 +536,24 @@ body.dark-mode .border-black {
 
 /* HOVER STYLING*/
 /* base style (mobile touch) */
-.navbar-side-arrow,
-.navbar-side-home,
-.navbar-side-theme {
+.back-to-top-arrow,
+.back-to-top-home,
+.back-to-top-theme {
   opacity: 0.71;
-  /* SHIMS */
 }
 
+/* hover style (mouse hover) */
+@media (hover: hover) {
+  .back-to-top-arrow:hover,
+  .back-to-top-home:hover,
+  .back-to-top-theme:hover {
+    opacity: 1;
+  }
+  .navbar-menu i:hover {
+    color: var(--color-blue-light);
+  }
+  /* SHIMS */
+}
 .spacer {
   height: 121px;
   text-align: center;
