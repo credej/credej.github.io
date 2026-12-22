@@ -433,7 +433,7 @@ body.dark-mode .stats {
     border-radius: 0;
     box-shadow: none !important;
     margin: 36px 0;
-    padding: 72px 48px 0;
+    padding: 72px 24px 0;
   }
   body .category-excerpt {
     text-align: center;
