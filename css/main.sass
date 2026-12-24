@@ -140,6 +140,21 @@ body
     a
       color: var(--color-orange)
 
+  .footer-construction
+    background-color: #D9044C
+    display: flex
+    justify-content: center
+    left: 0
+    right: 0
+    bottom: 0
+    padding: 12px 0
+    position: fixed
+    z-index: 9999
+    p
+      color: #fff
+      font-family: "Tiny5", monospace
+      text-transform: uppercase
+
   .footer-quick-links
     line-height: 2.4rem
     padding: 72px 0
@@ -160,6 +175,22 @@ body
     .hover-nostyle
       &:hover
         opacity: 0.8
+
+  .footer-status    
+    align-items: center
+    color: #6DFF9A
+    display: flex
+    flex-direction: row
+    justify-content: center
+    .circle
+      width: 12px
+      height: 12px
+      background-color: #6DFF9A
+      border-radius: 12px
+    p
+      font-family: "Reddit Mono", monospace
+      font-size: var(--font-xs)
+      padding: 0 12px
 
   .footer-text-flashing
     animation: blink-animation 0.87s infinite
@@ -205,6 +236,9 @@ body
       text-transform: uppercase
     i
       font-size: var(--font-xxl)
+
+  .hidden
+    display: none
 
   .img-fullsize-container
     img
@@ -628,6 +662,8 @@ body
 
 
   /* EFFECTS */
+  /* FIGURE OUT HOW TO NOT DUPLICATE THIS IN VARIABLES.SASS */
+
 
   .blinker
     animation: blink-animation 1s infinite
@@ -641,45 +677,3 @@ body
     animation-iteration-count: 1
     animation-timing-function: ease-in
     animation-duration: 0.25s
-
-  /* MISC. */
-
-  .footer-construction
-    background-color: #D9044C
-    display: flex
-    justify-content: center
-    left: 0
-    right: 0
-    bottom: 0
-    padding: 12px 0
-    position: fixed
-    z-index: 9999
-    p
-      color: #fff
-      font-family: "Tiny5", monospace
-      text-transform: uppercase
-
-  .footer-status    
-    align-items: center
-    color: #6DFF9A
-    display: flex
-    flex-direction: row
-    justify-content: center
-    .circle
-      width: 12px
-      height: 12px
-      background-color: #6DFF9A
-      border-radius: 12px
-    p
-      font-family: "Reddit Mono", monospace
-      font-size: var(--font-xs)
-      padding: 0 12px
-
-  .hidden
-    display: none
-
-
-
-
-
-

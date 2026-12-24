@@ -560,3 +560,22 @@ $c_1: #353540
 
 .line-height-1
   line-height: 1.8rem
+
+
+
+
+  /* EFFECTS */
+  /* FIGURE OUT HOW TO NOT DUPLICATE THIS IN MAIN.SASS */
+
+  .blinker
+    animation: blink-animation 1s infinite
+    -webkit-animation: blink-animation 1s infinite
+    -moz-animation: blink-animation 1s infinite
+    -o-animation: blink-animation 1s infinite
+
+  .fade-in
+    opacity: 1
+    animation-name: fadeInOpacity
+    animation-iteration-count: 1
+    animation-timing-function: ease-in
+    animation-duration: 0.25s

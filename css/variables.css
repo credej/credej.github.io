@@ -587,4 +587,19 @@ body.dark-mode .border-black {
 
 .line-height-1 {
   line-height: 1.8rem;
+  /* EFFECTS */
+  /* FIGURE OUT HOW TO NOT DUPLICATE THIS IN MAIN.SASS */
+}
+.line-height-1 .blinker {
+  animation: blink-animation 1s infinite;
+  -webkit-animation: blink-animation 1s infinite;
+  -moz-animation: blink-animation 1s infinite;
+  -o-animation: blink-animation 1s infinite;
+}
+.line-height-1 .fade-in {
+  opacity: 1;
+  animation-name: fadeInOpacity;
+  animation-iteration-count: 1;
+  animation-timing-function: ease-in;
+  animation-duration: 0.25s;
 }

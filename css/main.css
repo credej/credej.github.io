@@ -138,6 +138,22 @@ body .footer-caution {
 body .footer-caution a {
   color: var(--color-orange);
 }
+body .footer-construction {
+  background-color: #D9044C;
+  display: flex;
+  justify-content: center;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 12px 0;
+  position: fixed;
+  z-index: 9999;
+}
+body .footer-construction p {
+  color: #fff;
+  font-family: "Tiny5", monospace;
+  text-transform: uppercase;
+}
 body .footer-quick-links {
   line-height: 2.4rem;
   padding: 72px 0;
@@ -162,6 +178,24 @@ body .footer-quick-links span {
 }
 body .footer-quick-links .hover-nostyle:hover {
   opacity: 0.8;
+}
+body .footer-status {
+  align-items: center;
+  color: #6DFF9A;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+body .footer-status .circle {
+  width: 12px;
+  height: 12px;
+  background-color: #6DFF9A;
+  border-radius: 12px;
+}
+body .footer-status p {
+  font-family: "Reddit Mono", monospace;
+  font-size: var(--font-xs);
+  padding: 0 12px;
 }
 body .footer-text-flashing {
   animation: blink-animation 0.87s infinite;
@@ -212,6 +246,9 @@ body .header-simple-title h1 {
 }
 body .header-simple-title i {
   font-size: var(--font-xxl);
+}
+body .hidden {
+  display: none;
 }
 body .img-fullsize-container img {
   box-shadow: var(--box-shadow-2) !important;
@@ -663,6 +700,7 @@ body .section-header h5 {
 }
 body {
   /* EFFECTS */
+  /* FIGURE OUT HOW TO NOT DUPLICATE THIS IN VARIABLES.SASS */
 }
 body .blinker, body .navbar-logo h1:after, body .project-header h1:after {
   animation: blink-animation 1s infinite;
@@ -676,44 +714,4 @@ body .fade-in {
   animation-iteration-count: 1;
   animation-timing-function: ease-in;
   animation-duration: 0.25s;
-}
-body {
-  /* MISC. */
-}
-body .footer-construction {
-  background-color: #D9044C;
-  display: flex;
-  justify-content: center;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 12px 0;
-  position: fixed;
-  z-index: 9999;
-}
-body .footer-construction p {
-  color: #fff;
-  font-family: "Tiny5", monospace;
-  text-transform: uppercase;
-}
-body .footer-status {
-  align-items: center;
-  color: #6DFF9A;
-  display: flex;
-  flex-direction: row;
-  justify-content: center;
-}
-body .footer-status .circle {
-  width: 12px;
-  height: 12px;
-  background-color: #6DFF9A;
-  border-radius: 12px;
-}
-body .footer-status p {
-  font-family: "Reddit Mono", monospace;
-  font-size: var(--font-xs);
-  padding: 0 12px;
-}
-body .hidden {
-  display: none;
 }
