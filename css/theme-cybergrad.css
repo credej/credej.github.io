@@ -97,9 +97,6 @@ body .navbar-menu i {
 body .navbar-menu i:hover {
   color: var(--color-grey-6);
 }
-body .neon-blue {
-  animation: none;
-}
 body .project-section-container {
   margin: 0;
 }
@@ -190,9 +187,6 @@ body.dark-mode .navbar-menu i {
 }
 body.dark-mode .navbar-menu i:hover {
   color: var(--color-white);
-}
-body.dark-mode .neon-blue {
-  animation: pulsate-blue 0.11s ease-in-out infinite alternate;
 }
 body.dark-mode .project-header h2 {
   color: #BFE4E2;

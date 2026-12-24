@@ -238,8 +238,8 @@ body .intro-tooltip:hover::before, body .intro-tooltip:hover::after {
   opacity: 1;
   visibility: visible;
 }
-body .neon-blue {
-  animation: none;
+body .navbar-menu-cat-title i {
+  color: var(--color-grey-3);
 }
 body .project-tag {
   background: rgba(255, 255, 255, 0.1);
