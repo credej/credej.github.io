@@ -241,6 +241,9 @@ body .intro-tooltip:hover::before, body .intro-tooltip:hover::after {
 body .navbar-menu-cat-title i {
   color: var(--color-grey-3);
 }
+body .neon-blue {
+  animation: none;
+}
 body .project-tag {
   background: rgba(255, 255, 255, 0.1);
   color: var(--color-white);
