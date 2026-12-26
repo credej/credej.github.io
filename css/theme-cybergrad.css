@@ -56,10 +56,7 @@ body .footer-quick-links a {
   opacity: 1;
 }
 body .footer-quick-links a:hover {
-  color: #397369;
-}
-body .footer-quick-links i {
-  color: #397369;
+  color: #5EEAD4;
 }
 body .footer-quick-links span {
   color: #41A392;
@@ -83,19 +80,22 @@ body .menu-list a {
   text-shadow: var(--text-shadow-3);
 }
 body .navbar-logo h1 {
-  color: var(--color-grey-5);
+  color: #0ED7B8;
+}
+body .navbar-logo h1:after {
+  background-color: var(--color-grey-2);
 }
 body .navbar-logo h1:hover {
-  color: var(--color-grey-6);
+  color: #15ab94;
 }
 body .navbar-logo h1:hover:after {
-  background-color: var(--color-grey-1);
+  background-color: var(--color-grey-6);
 }
 body .navbar-menu i {
-  color: var(--color-grey-5);
+  color: #0ED7B8;
 }
 body .navbar-menu i:hover {
-  color: var(--color-grey-6);
+  color: #15ab94;
 }
 body .project-section-container {
   margin: 0;
@@ -159,12 +159,6 @@ body.dark-mode .b-game-card {
 body.dark-mode .badge h3 {
   color: #BFE4E2;
 }
-body.dark-mode .footer-quick-links a {
-  color: var(--color-grey-4);
-}
-body.dark-mode .footer-quick-links i {
-  color: var(--color-grey-2);
-}
 body.dark-mode .footer-quick-links span {
   color: var(--color-grey-5);
 }
@@ -174,19 +168,19 @@ body.dark-mode .img-fullsize figcaption {
   font-family: "Courier Prime", monospace;
 }
 body.dark-mode .navbar-logo h1 {
-  color: var(--color-grey-3);
+  color: var(--color-grey-5);
 }
 body.dark-mode .navbar-logo h1:hover {
-  color: var(--color-white);
+  color: var(--color-grey-1);
 }
 body.dark-mode .navbar-logo h1:hover:after {
-  background-color: var(--color-white);
+  background-color: var(--color-grey-1);
 }
 body.dark-mode .navbar-menu i {
-  color: var(--color-grey-3);
+  color: var(--color-grey-5);
 }
 body.dark-mode .navbar-menu i:hover {
-  color: var(--color-white);
+  color: var(--color-grey-1);
 }
 body.dark-mode .project-header h2 {
   color: #BFE4E2;

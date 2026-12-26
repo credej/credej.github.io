@@ -37,19 +37,22 @@ body .img-fullsize figcaption {
   color: var(--color-grey-5);
 }
 body .navbar-logo h1 {
-  color: var(--color-grey-5);
+  color: var(--color-grey-4);
+}
+body .navbar-logo h1:after {
+  background-color: var(--color-grey-4);
 }
 body .navbar-logo h1:hover {
-  color: var(--color-white);
-}
-body .navbar-logo h1:hover:after {
-  background-color: var(--color-grey-5);
-}
-body .navbar-menu i {
   color: var(--color-grey-5);
 }
+body .navbar-logo h1:hover:after {
+  background-color: var(--color-grey-8);
+}
+body .navbar-menu i {
+  color: var(--color-grey-4);
+}
 body .navbar-menu i:hover {
-  color: var(--color-white);
+  color: var(--color-grey-5);
 }
 body .project-header h2 {
   color: var(--color-grey-5);
