@@ -161,7 +161,7 @@ class Header extends HTMLElement {
       document.addEventListener('DOMContentLoaded', function() {
 
          // Mobile Menu Toggle
-         const menuBtn = document.getElementById("navbar-top");
+         const menuBtn = document.getElementById("navbar-top-menu");
          const mobileMenu = document.getElementById("navbar-top-menu-container");
 
          menuBtn.addEventListener("click", () => {

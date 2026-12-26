@@ -723,10 +723,11 @@ body.dark-mode .stats {
     font-size: var(--font-l);
   }
   body .category-links {
+    line-height: 2rem;
     padding: 8px 0 48px;
   }
   body .category-links a {
-    font-size: var(--font-l);
+    font-size: var(--font-m);
   }
   body .category-sub {
     padding: 24px 0;
