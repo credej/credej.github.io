@@ -26,6 +26,9 @@ body #navbar-theme-toggle {
 body #navbar-theme-toggle:hover {
   opacity: 1;
 }
+body .page-header {
+  padding: 120px 0 48px;
+}
 body .page-header-excerpt {
   background-color: #7B8A6F;
 }

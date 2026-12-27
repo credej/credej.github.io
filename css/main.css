@@ -181,18 +181,19 @@ body .footer-quick-links .hover-nostyle:hover {
 }
 body .footer-status {
   align-items: center;
-  color: #6DFF9A;
+  color: #FFFF00;
   display: flex;
   flex-direction: row;
   justify-content: center;
 }
 body .footer-status .circle {
+  background-color: #FFFF00;
   width: 12px;
   height: 12px;
-  background-color: #6DFF9A;
   border-radius: 12px;
 }
 body .footer-status p {
+  color: #FFFF00;
   font-family: "Reddit Mono", monospace;
   font-size: var(--font-xs);
   padding: 0 12px;
